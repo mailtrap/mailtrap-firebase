@@ -1,0 +1,14 @@
+.github/workflows/ci.yml
+  h_32e79f74e8df76 61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8475b10806ad4676d947a7c02635347fb030b2d5",
+  "prompts": {},
+  "humans": {
+    "h_32e79f74e8df76": {
+      "author": "Igor Dobryn <igor.dobryn@railsware.com>"
+    }
+  }
+}
